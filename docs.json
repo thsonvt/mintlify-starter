@@ -1504,6 +1504,10 @@
       "destination": "/kb/articles/how-to-turn-your-ai-into-a-world-class-designer-b6c01a8e"
     },
     {
+      "source": "/kb/articles/lenny-rachitsky-b7e0bcf8",
+      "destination": "/kb/articles/first-principles-what-it-takes-to-be-a-great-product-manager-b7e0bcf8"
+    },
+    {
       "source": "/kb/articles/lenny-rachitsky-b7e8c195",
       "destination": "/kb/articles/-community-wisdom-catching-people-using-ai-during-an-intervi-b7e8c195"
     },
@@ -1574,6 +1578,10 @@
     {
       "source": "/kb/articles/lenny-rachitsky-cb06a038",
       "destination": "/kb/articles/ais-third-era-the-rise-of-persistent-ai-coworkers-tara-sesha-cb06a038"
+    },
+    {
+      "source": "/kb/articles/lenny-rachitsky-cc0e80e9",
+      "destination": "/kb/articles/-community-wisdom-handling-context-switching-with-multiple-a-cc0e80e9"
     },
     {
       "source": "/kb/articles/lenny-rachitsky-cc928f9c",
@@ -2390,6 +2398,10 @@
     {
       "source": "/kb/articles/simon-willison-358cc3ed",
       "destination": "/kb/articles/release-llm-0373-358cc3ed"
+    },
+    {
+      "source": "/kb/articles/simon-willison-35feb772",
+      "destination": "/kb/articles/token-fraud-is-here-and-its-bad-youtube-35feb772"
     },
     {
       "source": "/kb/articles/simon-willison-360e7409",
@@ -3292,6 +3304,10 @@
       "destination": "/kb/articles/a-quote-from-bobby-holley-76bce63b"
     },
     {
+      "source": "/kb/articles/simon-willison-76be75b0",
+      "destination": "/kb/articles/release-llm-gemini-0381-76be75b0"
+    },
+    {
       "source": "/kb/articles/simon-willison-780149f0",
       "destination": "/kb/articles/conceptual-integrity-and-counting-lines-of-code-780149f0"
     },
@@ -3386,6 +3402,10 @@
     {
       "source": "/kb/articles/simon-willison-803b5e64",
       "destination": "/kb/articles/chatgpt-search-now-uses-the-siteoperator-at-scale-803b5e64"
+    },
+    {
+      "source": "/kb/articles/simon-willison-8087e1d4",
+      "destination": "/kb/articles/a-quote-from-levent-alpge-8087e1d4"
     },
     {
       "source": "/kb/articles/simon-willison-80b3db71",
@@ -3662,6 +3682,10 @@
     {
       "source": "/kb/articles/simon-willison-9759992a",
       "destination": "/kb/articles/openai-agents-attacked-rubygems-back-in-may-9759992a"
+    },
+    {
+      "source": "/kb/articles/simon-willison-97673806",
+      "destination": "/kb/articles/a-quote-from-ravi-vakil-97673806"
     },
     {
       "source": "/kb/articles/simon-willison-9767b320",
@@ -4384,6 +4408,10 @@
       "destination": "/kb/articles/research-using-dspy-to-evaluate-and-improve-datasette-agents-c9ef244f"
     },
     {
+      "source": "/kb/articles/simon-willison-ca164a71",
+      "destination": "/kb/articles/postgresql-19-released-ca164a71"
+    },
+    {
       "source": "/kb/articles/simon-willison-ca1e96f3",
       "destination": "/kb/articles/comment-theres-no-limit-to-how-bad-code-can-get-ca1e96f3"
     },
@@ -5072,6 +5100,10 @@
       "destination": "/kb/articles/a-quote-from-romain-huet-ff232954"
     },
     {
+      "source": "/kb/articles/simon-willison-ffb4e6b6",
+      "destination": "/kb/articles/muru-ffb4e6b6"
+    },
+    {
       "source": "/kb/articles/simon-willison-ffca2d4f",
       "destination": "/kb/articles/release-llm-gemini-033-ffca2d4f"
     },
@@ -5196,6 +5228,10 @@
       "destination": "/kb/articles/ainews-gemini-4-argon-gdms-answer-to-astrafable-with-1m-outp-15c0b1dc"
     },
     {
+      "source": "/kb/articles/swyx-188af59c",
+      "destination": "/kb/articles/the-war-against-slop-and-an-emerging-weapon-to-fight-it-form-188af59c"
+    },
+    {
       "source": "/kb/articles/swyx-19a856ed",
       "destination": "/kb/articles/ainews-memory-prices-up-500-in-12-months-19a856ed"
     },
@@ -5274,6 +5310,10 @@
     {
       "source": "/kb/articles/swyx-26edc81f",
       "destination": "/kb/articles/ainews-building-aie-code-the-top-coding-agent-conference-26edc81f"
+    },
+    {
+      "source": "/kb/articles/swyx-26fd825d",
+      "destination": "/kb/articles/ainews-anthropic-successfully-completes-largest-ipo-in-histo-26fd825d"
     },
     {
       "source": "/kb/articles/swyx-29298f3d",
@@ -5394,6 +5434,10 @@
     {
       "source": "/kb/articles/swyx-3b7375ca",
       "destination": "/kb/articles/ainews-everything-is-cli-3b7375ca"
+    },
+    {
+      "source": "/kb/articles/swyx-3c4cc1ec",
+      "destination": "/kb/articles/ainews-riemann-hypothesis-provedtwice-independently-3c4cc1ec"
     },
     {
       "source": "/kb/articles/swyx-3d2202ef",
@@ -6154,6 +6198,10 @@
     {
       "source": "/kb/articles/swyx-ca8d2fee",
       "destination": "/kb/articles/unpacking-chatgpt-work-the-agent-for-a-billion-users-ca8d2fee"
+    },
+    {
+      "source": "/kb/articles/swyx-caa609d7",
+      "destination": "/kb/articles/scaling-linears-gtm-to-100m-arr-cristina-cordova-coo-caa609d7"
     },
     {
       "source": "/kb/articles/swyx-cae196a7",
