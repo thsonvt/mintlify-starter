@@ -1,0 +1,80 @@
+---
+title: 'Release: datasette-charts 0.2a0'
+description: 'Simon Willison introduces the datasette-charts 0.2a0 plugin, highlighting its integration with Datasette Agent for generating charts via chat.'
+icon: 'newspaper'
+author: 'Simon Willison'
+authorId: 'simon-willison'
+published: '2026-11-24'
+sourceUrl: 'https://simonwillison.net/2026/Nov/24/datasette-charts/'
+topics: ["datasette","charting","plugins","data-visualization"]
+diataxisType: 'explanation'
+---
+
+<Info>
+**Original**: [Simon Willison](https://simonwillison.net/2026/Nov/24/datasette-charts/) · 24/11/2026
+</Info>
+
+## Summary
+
+Simon Willison introduces the datasette-charts 0.2a0 plugin, highlighting its integration with Datasette Agent for generating charts via chat.
+
+## Key Insights
+
+> "Today it's gained integration with Datasette Agent, so now you can ask chat for a chart."
+>
+> — Introduction of the plugin's new feature.
+
+> "I prompt Datasette Agent to 'Use #stats to show sqlite-utils downloads over time as a chart'."
+>
+> — Demonstration of how to use the plugin.
+
+> "It shows me a chart inline in the chat, and when I click 'Open in the chart builder' it opens the chart in a panel."
+>
+> — Description of the user experience with the plugin.
+
+## Topics
+
+- [datasette](/kb/topics/datasette)
+- [charting](/kb/topics/charting)
+- [plugins](/kb/topics/plugins)
+- [data-visualization](/kb/topics/data-visualization)
+
+---
+
+## Full Article
+
+I introduced this new charting plugin for Datasette yesterday. Today it's gained integration with Datasette Agent, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Download the video (MP4) I prompt Datasette Agent to "Use #stats to show sqlite-utils downloads over time as a chart" - where typing "#stats" opens a table search box. It shows me a chart inline in the chat, and when I click "Open in the chart builder" it opens the chart in a panel along with the table page. I use the table page to switch to a chart of "datasette", then when I ask the agent "what does the chart show?" it notices that I changed the content in the panel and describes the new Datasette chart to me. Here's a Markdown export of the chat from the video.
+
+---
+
+## Related Articles
+
+<CardGroup cols={1}>
+  <Card
+    title="Release: datasette-charts 0.1a0"
+    icon="newspaper"
+    href="/kb/articles/release-datasette-charts-01a0-dcf89aba"
+  >
+    Simon Willison · explanation · 83% similar
+  </Card>
+  <Card
+    title="Release: datasette-charts 0.3a0"
+    icon="newspaper"
+    href="/kb/articles/release-datasette-charts-03a0-a1a43726"
+  >
+    Simon Willison · reference · 79% similar
+  </Card>
+  <Card
+    title="Release: datasette-agent-charts 0.1a2"
+    icon="newspaper"
+    href="/kb/articles/release-datasette-agent-charts-01a2-8fc28d1f"
+  >
+    Simon Willison · reference · 79% similar
+  </Card>
+</CardGroup>
+
+---
+
+<Note>
+Originally published at [https://simonwillison.net/2026/Nov/24/datasette-charts/](https://simonwillison.net/2026/Nov/24/datasette-charts/).
+</Note>

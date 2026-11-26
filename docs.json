@@ -832,6 +832,10 @@
       "destination": "/kb/articles/-how-i-ai-fable-52-review-how-i-fight-token-fraud-as-a-solo--13d5532a"
     },
     {
+      "source": "/kb/articles/lenny-rachitsky-1485f5ee",
+      "destination": "/kb/articles/gemini-4-neon-beat-gpt-62-and-claude-in-my-25-task-ai-benchm-1485f5ee"
+    },
+    {
       "source": "/kb/articles/lenny-rachitsky-160e48b9",
       "destination": "/kb/articles/guillermo-rauch-vercel-ceo-on-how-v0-hit-3200-prs-merged-per-160e48b9"
     },
@@ -1840,6 +1844,10 @@
       "destination": "/kb/articles/tool-click-to-play-a-still-that-plays-079413e7"
     },
     {
+      "source": "/kb/articles/simon-willison-081c2b18",
+      "destination": "/kb/articles/sqlite3_rsync-database-remote-copy-tool-for-sqlite-081c2b18"
+    },
+    {
       "source": "/kb/articles/simon-willison-08289a33",
       "destination": "/kb/articles/tool-syntaqlite-playground-08289a33"
     },
@@ -1892,12 +1900,20 @@
       "destination": "/kb/articles/claude-fable-51-made-me-a-really-nice-animated-pelican-0b18cd85"
     },
     {
+      "source": "/kb/articles/simon-willison-0b4c5cc5",
+      "destination": "/kb/articles/glm-54-toward-generalized-coding-with-our-first-loop-transfo-0b4c5cc5"
+    },
+    {
       "source": "/kb/articles/simon-willison-0b6bf39a",
       "destination": "/kb/articles/datasette-agent-0b6bf39a"
     },
     {
       "source": "/kb/articles/simon-willison-0b7f8147",
       "destination": "/kb/articles/ai-doesnt-reduce-workit-intensifies-it-0b7f8147"
+    },
+    {
+      "source": "/kb/articles/simon-willison-0b874b34",
+      "destination": "/kb/articles/a-quote-from-jack-despain-zhou-0b874b34"
     },
     {
       "source": "/kb/articles/simon-willison-0bb24078",
@@ -1950,6 +1966,10 @@
     {
       "source": "/kb/articles/simon-willison-0f36b02d",
       "destination": "/kb/articles/release-llm-032-0f36b02d"
+    },
+    {
+      "source": "/kb/articles/simon-willison-0f60c1eb",
+      "destination": "/kb/articles/comment-the-new-york-times-warns-photographers-not-to-update-0f60c1eb"
     },
     {
       "source": "/kb/articles/simon-willison-0fa21631",
@@ -3168,6 +3188,10 @@
       "destination": "/kb/articles/comment-feeling-sad-about-ai-6a7987a1"
     },
     {
+      "source": "/kb/articles/simon-willison-6b130a2d",
+      "destination": "/kb/articles/release-datasette-charts-02a0-6b130a2d"
+    },
+    {
       "source": "/kb/articles/simon-willison-6b8fbd73",
       "destination": "/kb/articles/microsofts-new-mai-models-6b8fbd73"
     },
@@ -3230,6 +3254,10 @@
     {
       "source": "/kb/articles/simon-willison-709d6d61",
       "destination": "/kb/articles/a-quote-from-calif-research-709d6d61"
+    },
+    {
+      "source": "/kb/articles/simon-willison-71421baa",
+      "destination": "/kb/articles/release-datasette-agent-07a1-71421baa"
     },
     {
       "source": "/kb/articles/simon-willison-715c2eb4",
@@ -3844,8 +3872,16 @@
       "destination": "/kb/articles/the-pelican-comparison-grid-for-astra-is-pretty-interesting-a10fbf5e"
     },
     {
+      "source": "/kb/articles/simon-willison-a1554e67",
+      "destination": "/kb/articles/a-quote-from-scott-aaronson-a1554e67"
+    },
+    {
       "source": "/kb/articles/simon-willison-a1a1f580",
       "destination": "/kb/articles/running-the-full-server-side-datasette-python-app-in-the-bro-a1a1f580"
+    },
+    {
+      "source": "/kb/articles/simon-willison-a1a43726",
+      "destination": "/kb/articles/release-datasette-charts-03a0-a1a43726"
     },
     {
       "source": "/kb/articles/simon-willison-a1ad656f",
@@ -4276,6 +4312,10 @@
       "destination": "/kb/articles/google-api-keys-werent-secrets-but-then-gemini-changed-the-r-c04f7376"
     },
     {
+      "source": "/kb/articles/simon-willison-c061a3c6",
+      "destination": "/kb/articles/release-datasette-charts-02a1-c061a3c6"
+    },
+    {
       "source": "/kb/articles/simon-willison-c0d75f4e",
       "destination": "/kb/articles/covering-electricity-price-increases-from-our-data-centers-c0d75f4e"
     },
@@ -4338,6 +4378,10 @@
     {
       "source": "/kb/articles/simon-willison-c411bb7e",
       "destination": "/kb/articles/a-quote-from-jake-boggan-c411bb7e"
+    },
+    {
+      "source": "/kb/articles/simon-willison-c43e4d7b",
+      "destination": "/kb/articles/ladybirds-first-alpha-release-c43e4d7b"
     },
     {
       "source": "/kb/articles/simon-willison-c4ab1b43",
@@ -4672,6 +4716,10 @@
       "destination": "/kb/articles/tool-dns-lookup-da86c0c4"
     },
     {
+      "source": "/kb/articles/simon-willison-dab9f7fc",
+      "destination": "/kb/articles/three-llm-inflection-points-in-twelve-months-dab9f7fc"
+    },
+    {
       "source": "/kb/articles/simon-willison-dbdef19f",
       "destination": "/kb/articles/a-quote-from-dean-w-ball-dbdef19f"
     },
@@ -4690,6 +4738,10 @@
     {
       "source": "/kb/articles/simon-willison-dcf56097",
       "destination": "/kb/articles/gpt6-astra-dcf56097"
+    },
+    {
+      "source": "/kb/articles/simon-willison-dcf89aba",
+      "destination": "/kb/articles/release-datasette-charts-01a0-dcf89aba"
     },
     {
       "source": "/kb/articles/simon-willison-dd345ddf",
@@ -4818,6 +4870,10 @@
     {
       "source": "/kb/articles/simon-willison-e67b66fe",
       "destination": "/kb/articles/release-datasette-enrichments-llm-02a0-e67b66fe"
+    },
+    {
+      "source": "/kb/articles/simon-willison-e6c9400c",
+      "destination": "/kb/articles/gpt-62-astra-solves-a-historical-mystery-e6c9400c"
     },
     {
       "source": "/kb/articles/simon-willison-e6fe3a8e",
@@ -5164,6 +5220,10 @@
       "destination": "/kb/articles/beyond-alphafold-how-boltz-is-open-sourcing-the-future-of-dr-09329b6c"
     },
     {
+      "source": "/kb/articles/swyx-0985fdf6",
+      "destination": "/kb/articles/ainews-math-proofs-are-landing-faster-than-we-can-read-them-0985fdf6"
+    },
+    {
       "source": "/kb/articles/swyx-09d6ad4f",
       "destination": "/kb/articles/ainews-not-much-happened-today-09d6ad4f"
     },
@@ -5390,6 +5450,10 @@
     {
       "source": "/kb/articles/swyx-33fd2c03",
       "destination": "/kb/articles/ainews-autoresearch-sparks-of-recursive-self-improvement-33fd2c03"
+    },
+    {
+      "source": "/kb/articles/swyx-341e001c",
+      "destination": "/kb/articles/why-linear-says-issue-tracking-is-dead-cristina-cordova-coo-341e001c"
     },
     {
       "source": "/kb/articles/swyx-3489483d",
@@ -6164,6 +6228,10 @@
       "destination": "/kb/articles/owning-the-ai-pareto-frontier-jeff-dean-b9a15207"
     },
     {
+      "source": "/kb/articles/swyx-b9b4976d",
+      "destination": "/kb/articles/the-revolution-vs-the-renaissance-thariq-shihipar-openai-b9b4976d"
+    },
+    {
       "source": "/kb/articles/swyx-ba7acfb6",
       "destination": "/kb/articles/-an-oscar-two-asteroids-and-the-algorithm-in-your-sklearn-jo-ba7acfb6"
     },
@@ -6376,6 +6444,10 @@
       "destination": "/kb/articles/ainews-spacex-is-already-a-28byr-neocloud-e6b68217"
     },
     {
+      "source": "/kb/articles/swyx-e7d3afb9",
+      "destination": "/kb/articles/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-e7d3afb9"
+    },
+    {
       "source": "/kb/articles/swyx-e8b69d77",
       "destination": "/kb/articles/forward-deployed-engineers-and-the-future-of-software-engine-e8b69d77"
     },
@@ -6494,6 +6566,10 @@
     {
       "source": "/kb/articles/swyx-fda49f6c",
       "destination": "/kb/articles/retrieval-after-rag-hybrid-search-agents-and-database-design-fda49f6c"
+    },
+    {
+      "source": "/kb/articles/swyx-fe08d6a7",
+      "destination": "/kb/articles/ainews-gemini-4-neon-marks-gdms-full-return-as-a-frontier-la-fe08d6a7"
     },
     {
       "source": "/kb/articles/swyx-fe7c5809",
