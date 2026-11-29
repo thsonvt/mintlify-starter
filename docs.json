@@ -904,6 +904,10 @@
       "destination": "/kb/articles/advanced-evals-how-to-find-and-fix-hidden-ai-failures-in-you-22cabb7c"
     },
     {
+      "source": "/kb/articles/lenny-rachitsky-2312166f",
+      "destination": "/kb/articles/-community-wisdom-getting-hired-for-a-lower-level-role-build-2312166f"
+    },
+    {
       "source": "/kb/articles/lenny-rachitsky-24a555a8",
       "destination": "/kb/articles/how-intercom-2xd-their-engineering-velocity-in-9-months-with-24a555a8"
     },
@@ -1620,6 +1624,10 @@
       "destination": "/kb/articles/-how-i-ai-codex-goals-explained-claude-opus-48-review-buildi-d3743ee8"
     },
     {
+      "source": "/kb/articles/lenny-rachitsky-d6080d30",
+      "destination": "/kb/articles/coding-is-solvednow-what-do-we-do-simon-willison-d6080d30"
+    },
+    {
       "source": "/kb/articles/lenny-rachitsky-d66fa605",
       "destination": "/kb/articles/how-i-fight-token-fraud-as-a-solo-founder-d66fa605"
     },
@@ -2124,6 +2132,10 @@
       "destination": "/kb/articles/quoting-andrew-deck-for-niemen-lab-192d4e92"
     },
     {
+      "source": "/kb/articles/simon-willison-1992dbbe",
+      "destination": "/kb/articles/code-driven-ai-illustrations-are-more-useful-than-images-fro-1992dbbe"
+    },
+    {
       "source": "/kb/articles/simon-willison-19af0653",
       "destination": "/kb/articles/thoughts-on-openai-acquiring-astral-and-uvruffty-19af0653"
     },
@@ -2218,6 +2230,10 @@
     {
       "source": "/kb/articles/simon-willison-20b9a146",
       "destination": "/kb/articles/a-quote-from-drew-breunig-20b9a146"
+    },
+    {
+      "source": "/kb/articles/simon-willison-20cc148a",
+      "destination": "/kb/articles/release-datasette-mcp-04-20cc148a"
     },
     {
       "source": "/kb/articles/simon-willison-20dca3df",
@@ -2486,6 +2502,10 @@
     {
       "source": "/kb/articles/simon-willison-3bf5d6de",
       "destination": "/kb/articles/research-parse_number-as-a-sqlite-extension-c-vs-rust-3bf5d6de"
+    },
+    {
+      "source": "/kb/articles/simon-willison-3c000988",
+      "destination": "/kb/articles/release-datasette-charts-04a0-3c000988"
     },
     {
       "source": "/kb/articles/simon-willison-3c1fb58c",
@@ -4944,6 +4964,10 @@
       "destination": "/kb/articles/i-discovered-a-sound-that-leaks-your-exact-location-and-its--eb37403b"
     },
     {
+      "source": "/kb/articles/simon-willison-eb89cdd9",
+      "destination": "/kb/articles/release-datasette-charts-pie-01a0-eb89cdd9"
+    },
+    {
       "source": "/kb/articles/simon-willison-eb9ab2b3",
       "destination": "/kb/articles/a-quote-from-chengpeng-mou-eb9ab2b3"
     },
@@ -5234,6 +5258,10 @@
     {
       "source": "/kb/articles/swyx-0ce8a065",
       "destination": "/kb/articles/ainews-gemini-37-flash-brings-gdm-back-to-the-forefront-0ce8a065"
+    },
+    {
+      "source": "/kb/articles/swyx-0cf44fd5",
+      "destination": "/kb/articles/ainews-inside-the-exploding-coding-data-market-0cf44fd5"
     },
     {
       "source": "/kb/articles/swyx-0d6836e7",
@@ -6162,6 +6190,10 @@
     {
       "source": "/kb/articles/swyx-ad7f592a",
       "destination": "/kb/articles/marc-andreessen-introspects-on-the-death-of-the-browser-pi-o-ad7f592a"
+    },
+    {
+      "source": "/kb/articles/swyx-af3b7c21",
+      "destination": "/kb/articles/inside-the-ai-training-data-market-gabe-greenberg-g2i-af3b7c21"
     },
     {
       "source": "/kb/articles/swyx-af44e556",
