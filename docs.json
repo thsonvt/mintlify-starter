@@ -1120,6 +1120,10 @@
       "destination": "/kb/articles/how-to-do-ai-analysis-you-can-actually-trust-52ad310d"
     },
     {
+      "source": "/kb/articles/lenny-rachitsky-546023de",
+      "destination": "/kb/articles/-how-i-ai-my-late-2026-model-bench-5-ai-video-workflows-i-ac-546023de"
+    },
+    {
       "source": "/kb/articles/lenny-rachitsky-54ae3f25",
       "destination": "/kb/articles/a-guide-to-advanced-b2b-positioning-54ae3f25"
     },
@@ -1762,6 +1766,10 @@
     {
       "source": "/kb/articles/lenny-rachitsky-f0275d37",
       "destination": "/kb/articles/-community-wisdom-what-to-do-when-non-pms-start-shipping-dir-f0275d37"
+    },
+    {
+      "source": "/kb/articles/lenny-rachitsky-f0de4da2",
+      "destination": "/kb/articles/my-ai-video-stack-5-workflows-with-gemini-4-neon-and-claude--f0de4da2"
     },
     {
       "source": "/kb/articles/lenny-rachitsky-f3ac6ec8",
@@ -3308,6 +3316,10 @@
       "destination": "/kb/articles/release-sqlite-utils-421-7274da00"
     },
     {
+      "source": "/kb/articles/simon-willison-732a8c2c",
+      "destination": "/kb/articles/release-datasette-charts-05a0-732a8c2c"
+    },
+    {
       "source": "/kb/articles/simon-willison-73aba3a2",
       "destination": "/kb/articles/gpt62-astra-and-gpt62-sol-73aba3a2"
     },
@@ -3484,6 +3496,10 @@
       "destination": "/kb/articles/release-llm-anthropic-026-81d102c2"
     },
     {
+      "source": "/kb/articles/simon-willison-82072b13",
+      "destination": "/kb/articles/release-sqlite-utils-422-82072b13"
+    },
+    {
       "source": "/kb/articles/simon-willison-827ec11f",
       "destination": "/kb/articles/release-llm-037-827ec11f"
     },
@@ -3518,6 +3534,10 @@
     {
       "source": "/kb/articles/simon-willison-86aff01b",
       "destination": "/kb/articles/gemini-3-deep-think-86aff01b"
+    },
+    {
+      "source": "/kb/articles/simon-willison-871e0aae",
+      "destination": "/kb/articles/lennys-podcast-coding-is-solvednow-what-do-we-dosimon-willis-871e0aae"
     },
     {
       "source": "/kb/articles/simon-willison-8827e237",
@@ -5812,6 +5832,10 @@
       "destination": "/kb/articles/ainews-spacexai-launches-grok-45-first-opus-class-model-post-659bbd12"
     },
     {
+      "source": "/kb/articles/swyx-68303cd8",
+      "destination": "/kb/articles/-your-brain-is-not-ram-your-personality-is-in-the-wetware-vi-68303cd8"
+    },
+    {
       "source": "/kb/articles/swyx-69028ae0",
       "destination": "/kb/articles/ainews-gpt-54-sota-knowledge-work-and-coding-and-cua-model-o-69028ae0"
     },
@@ -6166,6 +6190,10 @@
     {
       "source": "/kb/articles/swyx-a96af80e",
       "destination": "/kb/articles/ainews-amd-buys-world-labs-for-82b-as-atlas-solves-sparse-re-a96af80e"
+    },
+    {
+      "source": "/kb/articles/swyx-aa28e885",
+      "destination": "/kb/articles/how-canva-competes-in-the-ai-era-models-evals-mcp-aa28e885"
     },
     {
       "source": "/kb/articles/swyx-aa94504d",
